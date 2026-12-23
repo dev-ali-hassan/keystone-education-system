@@ -73,3 +73,8 @@
  .contact footer small {order:0}
 }
 @media(max-width:350px){.masthead>.brand{width:104px}}
+@media(max-width:650px){
+ .results .rank .score p {display:block}
+ .results .rank strong {display:block;margin:1px 0 0}
+ .results .podium {gap:14px 4vw}
+}
