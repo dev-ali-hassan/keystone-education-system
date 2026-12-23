@@ -1,26 +1,43 @@
+'use client'
+import {useEffect,useRef} from 'react'
 import Image from 'next/image'
 import {ArrowUp,ArrowUpRight} from 'lucide-react'
 import type { Site } from '@/content/site'
 
 export default function Contact({hours,location,identity,mode}:Pick<Site,'hours'|'location'|'identity'|'mode'>){
+  const root=useRef<HTMLElement>(null)
+  useEffect(()=>{
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+      if(e.isIntersecting){(e.target as HTMLElement).dataset.revealed='true';observer.unobserve(e.target)}
+    }),{threshold:.15})
+    root.current?.querySelectorAll('[data-entrance]').forEach(e=>observer.observe(e))
+    return ()=>observer.disconnect()
+  },[])
   const phone=mode==='live' && location.phoneVerified
   const mapping=mode==='live' && location.addressVerified
   const digits=location.phone.replace(/\D/g,'')
-  return <section id="contact" className="contact band" aria-labelledby="contact-title">
+  return <section ref={root} id="contact" className="contact band" aria-labelledby="contact-title">
     <div className="inner">
-      <div className="schedule">
-        <div>
-          <p className="eyebrow">Evening schedule</p>
-          <p className="hours">{hours.start}<span> – </span>{hours.end}</p>
+      <div className="evening" data-entrance>
+        <p className="eyebrow">The evening experience</p>
+        <h2>Every hour,<br/><em>a step forward.</em></h2>
+        <div className="evening-times">
+          {[hours.start,hours.end].map((t,i)=><div key={t}><p>{t.split(' ')[0]} <small>{t.split(' ')[1]}</small></p><span>{i?'Classes conclude':'Classes begin'}</span></div>)}
         </div>
-        <p className="body-copy">{hours.breaks}</p>
-        <div className="timeline" aria-hidden="true"/>
+        <ol className="hour-line" aria-label="Evening hours">
+          {['4:00','5:00','6:00','7:00','8:00'].map((t,i)=><li key={t} style={{'--order':i} as React.CSSProperties}><span>{t}</span></li>)}
+        </ol>
+        <p className="body-copy prayer">{hours.breaks}</p>
       </div>
-      <div className="contact-body">
+      <div className="closing-title" data-entrance>
+        <div><p className="eyebrow">Your next chapter</p><h2 id="contact-title">Great futures<br/><em>begin here.</em></h2></div>
+        <a className="contact-link" href="#office"><span><b>Get in touch</b><i><ArrowUpRight size={17}/></i></span></a>
+      </div>
+      <div className="contact-body" data-entrance>
         <div>
-          <h2 id="contact-title">Contact <em>Keystone.</em></h2>
+          <p className="eyebrow" id="office">Visit the academy</p>
           <dl>
-            <div><dt>Principal</dt>
+            <div><dt>Principal’s office</dt>
               <dd>{phone?<a href={'tel:+'+digits}>{location.phone}<ArrowUpRight/></a>:location.phone}</dd></div>
             <div><dt>Address</dt><dd>{location.address}</dd></div>
           </dl>
@@ -36,9 +53,9 @@ export default function Contact({hours,location,identity,mode}:Pick<Site,'hours'
           <small>Illustrative map only</small>
         </div>
       </div>
+      <div className="closing-word" data-entrance><span>KEYSTONE</span></div>
       <footer>
-        <a href="#home"><Image src="/brand/keystone-light.svg" alt={identity.name} unoptimized width={190} height={44}/></a>
-        <small>{mode==='demo'?'Academy preview · Demonstration content':'© '+identity.name}</small>
+        <small>© {new Date().getFullYear()} {identity.name}{mode==='demo'?' · Demonstration content':''}</small>
         <a href="#home">Back to top <ArrowUp size={18}/></a>
       </footer>
     </div>

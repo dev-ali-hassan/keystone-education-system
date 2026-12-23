@@ -49,16 +49,16 @@ export function useAchievement(group:string) {
       const sequence=gsap.timeline({
         onUpdate:show,
         scrollTrigger:{
-          trigger:root,start:'top 34%',end:'bottom bottom',scrub:.18,
+          trigger:root,start:'top top',end:'bottom bottom',scrub:.18,
           invalidateOnRefresh:true,onLeaveBack:reset
         }
       })
-      sequence.to(light,{amount:1,duration:.15,ease:'sine.out'},0)
-      for(const [i,start] of [ .15,.596,.676 ].entries()){
-        sequence.to(entrance[i],{rise:1,duration:i===0?.256:.211,ease:'power2.inOut'},start)
-          .to(entrance[i],{score:1,duration:i===0?.134:.105,ease:'power2.out'},start+(i===0?.17:.14))
+      sequence.to(light,{amount:1,duration:.08,ease:'sine.out'},0)
+      for(const [i,start] of [ .23,.49,.75 ].entries()){
+        sequence.to(entrance[i],{rise:1,duration:.13,ease:'power2.inOut'},start)
+          .to(entrance[i],{score:1,duration:.08,ease:'power2.out'},start+.07)
       }
-      sequence.to({end:0},{end:1,duration:.078},.922)
+      sequence.to({end:0},{end:1,duration:.10},.90)
       show()
       swap.current=()=>{
         // A filter is an explicit request to see the complete group. Keep

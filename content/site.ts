@@ -21,7 +21,7 @@ export function getSite(){
         {value:programs.length, label:'Academic levels'}
       ]
     },
-    hours:{start:'4:00 PM',end:'8:00 PM',breaks:'Prayer breaks are part of the evening schedule and follow local prayer times.'},
+    hours:{start:'4:00 PM',end:'8:00 PM',breaks:'Prayer breaks are provided during the evening schedule and follow local prayer times.'},
     location:{
       phone:'+92 300 0000001', address:'Near Chur Chowk, Rawalpindi, Punjab, Pakistan.',
       area:'Chur Chowk area', city:'Rawalpindi', phoneVerified:false, addressVerified:false

@@ -40,7 +40,7 @@ img,svg,a { -webkit-user-drag:none }
 }
 .achievement-stage::after { background:url(/brand/crest.svg) center 69% / auto 89% no-repeat; opacity:calc(.045 * var(--light,1)) }
 .results[data-directed] .achievement-stage { position:sticky; top:0 }
-.results[data-directed]::after { content:''; display:block; height:154svh; position:static }
+.results[data-directed]::after { content:''; display:block; height:350svh; position:static }
 .results .result-top { padding-bottom:clamp(16px,2.55svh,40px); clip-path:inset(-6% -3% calc(112% - var(--light,1)*117%) -3%) }
 .results .result-top h2 { font-size:clamp(44px,min(5vw,7.3svh),84px) }
 .results .result-top .eyebrow { margin-bottom:9px }

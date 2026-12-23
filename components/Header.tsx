@@ -42,7 +42,8 @@ export default function Header({name}: {name:string}) {
   </a>
   return <header className="masthead" ref={header}>
     {logo(true)}
-    <nav className="desktop-nav" aria-label="Primary">{links.slice(0,-1).map(item)}</nav>
+    <nav className="desktop-nav" aria-label="Primary">{links.slice(0,4).map(item)}</nav>
+    <nav className="desktop-nav nav-right" aria-label="Explore">{links.slice(4,-1).map(item)}</nav>
     <a className="contact-link" href="#contact" onPointerMove={e=>{
       if(e.pointerType!=='mouse'||!matchMedia('(hover:hover) and (pointer:fine) and (any-pointer:fine) and (prefers-reduced-motion:no-preference)').matches||matchMedia('(any-pointer:coarse)').matches)return
       const el=e.currentTarget,b=el.getBoundingClientRect()
@@ -53,7 +54,7 @@ export default function Header({name}: {name:string}) {
     <button className="menu-button" aria-label="Open navigation" aria-haspopup="dialog" aria-expanded={open}
       onClick={()=>{nav.current?.showModal();setOpen(true)}}><Menu size={26}/></button>
     <dialog className="mobile-nav" ref={nav} onClose={()=>setOpen(false)} aria-label="Navigation">
-      <div>{logo(true)}<button className="menu-button" aria-label="Close navigation" onClick={()=>nav.current?.close()}><X size={28}/></button></div>
+      <div><span>Explore Keystone</span><button className="menu-button" aria-label="Close navigation" onClick={()=>nav.current?.close()}><X size={28}/></button></div>
       <nav>{links.map(item)}</nav>
     </dialog>
   </header>

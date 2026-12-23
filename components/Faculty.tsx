@@ -3,7 +3,7 @@
 import {useLayoutEffect,useRef,useState} from 'react'
 import type {PointerEvent} from 'react'
 import Image from 'next/image'
-import {ArrowLeft,ArrowRight} from 'lucide-react'
+import {ArrowLeft,ArrowRight,Pause,Play} from 'lucide-react'
 import {gsap} from 'gsap'
 import {reduced} from './exhibition'
 import type {Teacher} from '@/content/people'
@@ -18,7 +18,31 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   const bios=Array.from(root.querySelectorAll<HTMLElement>('.teacher-bio'))
   const count=cards.length
   const rotation={turn:0}
-  let target=0
+  let target=0, visible=false, hovered=false, focused=false, locked=false, dragging=false, speed=0, cooldown=0
+  const media=matchMedia('(prefers-reduced-motion: reduce)')
+  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()})
+  const hover=()=>{hovered=root.matches(':hover')&&matchMedia('(hover:hover)').matches;sync()}
+  const focus=(event:FocusEvent)=>{
+    focused=event.type==='focusin'||(event.relatedTarget instanceof Node&&root.contains(event.relatedTarget))
+    sync()
+  }
+  function sync(){
+    gsap.ticker.remove(tick)
+    if(visible&&!document.hidden&&!media.matches)gsap.ticker.add(tick)
+  }
+  function tick(_time:number,delta:number){
+    const dt=Math.min(delta/1000,.06)
+    const stop=hovered||focused||locked||dragging||!!tween?.isActive()||performance.now()<cooldown
+    speed+=(Number(!stop)-speed)*(1-Math.exp(-dt*5))
+    if(speed<.001)return
+    rotation.turn+=speed*dt/7
+    target=Math.round(rotation.turn)
+    paint()
+  }
+  observer.observe(root)
+  root.addEventListener('pointerenter',hover);root.addEventListener('pointerleave',hover)
+  root.addEventListener('focusin',focus);root.addEventListener('focusout',focus)
+  document.addEventListener('visibilitychange',sync);media.addEventListener('change',sync)
   let tween:gsap.core.Tween|undefined
   const offset=(i:number)=>wrap(rotation.turn-i+count/2,count)-count/2
   let current=0
@@ -43,15 +67,16 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
         card.style.setProperty('--shade',String(.21*falloff+.083*distance))
       }
       const bio=bios[i]
-      const mask=Math.min(1,Math.pow(distance*2,1.6))
+      const mask=Math.min(1,Math.max(0,(distance-.43)/.07))
       bio.style.opacity=String(1-mask)
-      bio.style.transform='translateY('+(-d*23)+'px)'
+      bio.style.transform='translateY('+(-Math.sign(d)*mask*18)+'px)'
       bio.style.clipPath='inset('+(d>0?mask*100:0)+'% 0 '+(d<0?mask*100:0)+'% 0)'
       bio.setAttribute('aria-hidden',String(!active))
     })
   }
   function settle(to:number){
     tween?.kill()
+    speed=0;cooldown=performance.now()+2300;dragging=false
     target=to
     tween=gsap.to(rotation,{turn:to,duration:reduced()?0:.57+.09*Math.min(2,Math.abs(to-rotation.turn)),
       ease:'power2.inOut',onUpdate:paint})
@@ -60,10 +85,14 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   return {
     move:(by:number)=>settle(target+by),
     pick:(i:number)=>settle(Math.round(rotation.turn-offset(i))),
-    begin(){tween?.kill();return rotation.turn},
+    pause(value:boolean){locked=value;sync()},
+    begin(){tween?.kill();dragging=true;speed=0;return rotation.turn},
     drag(turn:number){rotation.turn=turn;paint()},
     release(velocity:number){settle(Math.round(rotation.turn+velocity))},
-    dispose(){tween?.kill()}
+    dispose(){tween?.kill();gsap.ticker.remove(tick);observer.disconnect()
+      root.removeEventListener('pointerenter',hover);root.removeEventListener('pointerleave',hover)
+      root.removeEventListener('focusin',focus);root.removeEventListener('focusout',focus)
+      document.removeEventListener('visibilitychange',sync);media.removeEventListener('change',sync)}
   }
 }
 
@@ -73,6 +102,7 @@ export default function Faculty({people,note}:{people:Teacher[],note:string}){
   const gesture=useRef<{x:number,y:number,start:number,time:number,last:number,axis?:string,speed:number,id:number}|null>(null)
   const ignoreClick=useRef(false)
   const [active,setActive]=useState(0)
+  const [paused,setPaused]=useState(false)
   useLayoutEffect(()=>{
     const root=section.current!
     const controller=control.current=wheel(root,setActive)
@@ -131,6 +161,8 @@ export default function Faculty({people,note}:{people:Teacher[],note:string}){
         <div className="pager">
           <button className="circle" aria-label="Previous teacher" onClick={()=>control.current?.move(-1)}><ArrowLeft/></button>
           <button className="circle" aria-label="Next teacher" onClick={()=>control.current?.move(1)}><ArrowRight/></button>
+          <button className="circle" aria-label={paused?'Play automatic rotation':'Pause automatic rotation'} aria-pressed={paused}
+            onClick={()=>{control.current?.pause(!paused);setPaused(!paused)}}>{paused?<Play/>:<Pause/>}</button>
           <span role="status" className="sr-only">{people[active].name}, {active+1} of {people.length}</span>
         </div>
         <p className="fine">{note} {people[active].status==='demo'&&'Fictional profiles and generated portraits for demonstration.'}</p>

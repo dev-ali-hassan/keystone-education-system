@@ -1,0 +1,356 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "logoBefore": 720,
+      "logoAfter": 720,
+      "nav": [
+        [
+          "brand",
+          634,
+          806
+        ],
+        [
+          "desktop-nav",
+          195.765625,
+          459.34375
+        ],
+        [
+          "desktop-nav nav-right",
+          921.453125,
+          1078.875
+        ],
+        [
+          "contact-link",
+          1100.46875,
+          1244.234375
+        ]
+      ],
+      "gallery": {
+        "top": 184.453125,
+        "bottom": 754.453125,
+        "navbarBottom": 76,
+        "panels": [
+          {
+            "top": 184.453125,
+            "bottom": 754.453125,
+            "radius": "14px"
+          },
+          {
+            "top": 184.453125,
+            "bottom": 754.453125,
+            "radius": "14px"
+          },
+          {
+            "top": 184.453125,
+            "bottom": 754.453125,
+            "radius": "14px"
+          },
+          {
+            "top": 184.453125,
+            "bottom": 754.453125,
+            "radius": "14px"
+          },
+          {
+            "top": 184.453125,
+            "bottom": 754.453125,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "logoBefore": 640,
+      "logoAfter": 640,
+      "nav": [
+        [
+          "brand",
+          554,
+          726
+        ],
+        [
+          "desktop-nav",
+          176.59375,
+          421.15625
+        ],
+        [
+          "desktop-nav nav-right",
+          802.078125,
+          949.03125
+        ],
+        [
+          "contact-link",
+          968.21875,
+          1103.40625
+        ]
+      ],
+      "gallery": {
+        "top": 174.59375,
+        "bottom": 714.59375,
+        "navbarBottom": 76,
+        "panels": [
+          {
+            "top": 174.59375,
+            "bottom": 714.59375,
+            "radius": "14px"
+          },
+          {
+            "top": 174.59375,
+            "bottom": 714.59375,
+            "radius": "14px"
+          },
+          {
+            "top": 174.59375,
+            "bottom": 714.59375,
+            "radius": "14px"
+          },
+          {
+            "top": 174.59375,
+            "bottom": 714.59375,
+            "radius": "14px"
+          },
+          {
+            "top": 174.59375,
+            "bottom": 714.59375,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "logoBefore": 512,
+      "logoAfter": 512,
+      "nav": [
+        [
+          "brand",
+          437,
+          587
+        ],
+        [
+          "desktop-nav",
+          80,
+          313.078125
+        ],
+        [
+          "desktop-nav nav-right",
+          650.328125,
+          793.453125
+        ],
+        [
+          "contact-link",
+          808.8125,
+          944
+        ]
+      ],
+      "gallery": {
+        "top": 159.546875,
+        "bottom": 729.546875,
+        "navbarBottom": 76,
+        "panels": [
+          {
+            "top": 159.546875,
+            "bottom": 729.546875,
+            "radius": "14px"
+          },
+          {
+            "top": 159.546875,
+            "bottom": 729.546875,
+            "radius": "14px"
+          },
+          {
+            "top": 159.546875,
+            "bottom": 729.546875,
+            "radius": "14px"
+          },
+          {
+            "top": 159.546875,
+            "bottom": 729.546875,
+            "radius": "14px"
+          },
+          {
+            "top": 159.546875,
+            "bottom": 729.546875,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "logoBefore": 384,
+      "logoAfter": 384,
+      "nav": [
+        [
+          "brand",
+          309,
+          459
+        ],
+        [
+          "contact-link",
+          69.078125,
+          204.265625
+        ],
+        [
+          "menu-button",
+          654.921875,
+          698.921875
+        ]
+      ],
+      "gallery": {
+        "top": 392.6875,
+        "bottom": 882.6875,
+        "navbarBottom": 70,
+        "panels": [
+          {
+            "top": 392.6875,
+            "bottom": 882.6875,
+            "radius": "14px"
+          },
+          {
+            "top": 392.6875,
+            "bottom": 882.6875,
+            "radius": "14px"
+          },
+          {
+            "top": 392.6875,
+            "bottom": 882.6875,
+            "radius": "14px"
+          },
+          {
+            "top": 392.6875,
+            "bottom": 882.6875,
+            "radius": "14px"
+          },
+          {
+            "top": 392.6875,
+            "bottom": 882.6875,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "logoBefore": 195,
+      "logoAfter": 195,
+      "nav": [
+        [
+          "brand",
+          135,
+          255
+        ],
+        [
+          "contact-link",
+          27.28125,
+          113.28125
+        ],
+        [
+          "menu-button",
+          318.71875,
+          362.71875
+        ]
+      ],
+      "gallery": {
+        "top": 441.3125,
+        "bottom": 928.8125,
+        "navbarBottom": 67,
+        "panels": [
+          {
+            "top": 441.3125,
+            "bottom": 686.375,
+            "radius": "14px"
+          },
+          {
+            "top": 696.375,
+            "bottom": 746.984375,
+            "radius": "14px"
+          },
+          {
+            "top": 756.984375,
+            "bottom": 807.59375,
+            "radius": "14px"
+          },
+          {
+            "top": 817.59375,
+            "bottom": 868.203125,
+            "radius": "14px"
+          },
+          {
+            "top": 878.203125,
+            "bottom": 928.8125,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "logoBefore": 180,
+      "logoAfter": 180,
+      "nav": [
+        [
+          "brand",
+          120,
+          240
+        ],
+        [
+          "contact-link",
+          25.1875,
+          111.1875
+        ],
+        [
+          "menu-button",
+          290.8125,
+          334.8125
+        ]
+      ],
+      "gallery": {
+        "top": 441.046875,
+        "bottom": 891.046875,
+        "navbarBottom": 67,
+        "panels": [
+          {
+            "top": 441.046875,
+            "bottom": 665.265625,
+            "radius": "14px"
+          },
+          {
+            "top": 675.265625,
+            "bottom": 721.71875,
+            "radius": "14px"
+          },
+          {
+            "top": 731.71875,
+            "bottom": 778.15625,
+            "radius": "14px"
+          },
+          {
+            "top": 788.15625,
+            "bottom": 834.609375,
+            "radius": "14px"
+          },
+          {
+            "top": 844.609375,
+            "bottom": 891.046875,
+            "radius": "14px"
+          }
+        ]
+      },
+      "completed": true
+    }
+  ],
+  "errors": []
+}
