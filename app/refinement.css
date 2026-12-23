@@ -13,7 +13,8 @@
 .life .circle:hover svg {translate:3px}
 .life .circle:first-child:hover svg {translate:-3px}
 .evening {padding-block:20px 70px;border-bottom:1px solid var(--line)}
-.contact .evening h2,.contact .closing-title h2 {font-size:clamp(40px,4.8vw,80px);line-height:1.12}
+.contact .evening h2 {font-size:clamp(40px,4.8vw,80px);line-height:1.12}
+.contact .closing-title h2 {font-size:clamp(36px,3.8vw,66px);line-height:1.1}
 .evening-times {display:flex;justify-content:space-between;margin-top:48px}
 .evening-times>div:last-child {text-align:right}
 .evening-times p {font:450 clamp(36px,4vw,62px)/1.1 var(--display);letter-spacing:-.05em}
@@ -26,14 +27,14 @@
 .hour-line li::before {content:'';position:absolute;top:-3px;left:50%;height:7px;width:1px;background:currentColor}
 .hour-line li:first-child,.hour-line li:last-child {color:var(--gold)}
 .prayer.body-copy {max-width:58ch;font-size:15px}
-.closing-title {display:flex;align-items:center;justify-content:space-between;padding-top:76px;gap:24px}
-.contact-body {margin:48px 0 70px}
+.closing-title {display:flex;align-items:center;justify-content:space-between;padding-top:36px;gap:20px}
+.contact-body {margin:24px 0 28px}
 .contact dl {margin-top:22px}
-.contact .area-map {border:1px solid #a9bed137;border-radius:14px;aspect-ratio:1.65}
+.contact .area-map {width:45%;border:1px solid #a9bed137;border-radius:14px;aspect-ratio:1.9}
 .area-map p::before {content:'';display:block;margin:0 auto 15px;width:9px;height:9px;border:2px solid var(--gold);border-radius:50%;box-shadow:0 0 0 8px #edcf9f18}
-.closing-word {overflow:hidden;padding-block:20px;line-height:1}
-.closing-word span {display:block;font:650 clamp(44px,18vw,330px)/1.05 var(--display);letter-spacing:-.07em;color:#e1e7ee}
-.contact footer {padding-block:28px}
+.closing-word {overflow:hidden;padding-block:4px;line-height:1}
+.closing-word span {display:block;font:650 clamp(44px,13vw,248px)/1.05 var(--display);letter-spacing:-.07em;color:#e1e7ee}
+.contact footer {padding-block:17px}
 @keyframes closing-rise {from {transform:translateY(110%);clip-path:inset(0 0 100%)}to {transform:none;clip-path:inset(-5%)}}
 @keyframes hour-draw {from {transform:scaleX(0)}to {transform:scaleX(1)}}
 @keyframes hour-light {0% {left:0;opacity:0}20%{opacity:1}80%{opacity:1}100% {left:99%;opacity:0}}
@@ -66,10 +67,10 @@
  .masthead>.contact-link>span {width:8.6em}
  .gallery {height:clamp(448px,125vw,640px)}
  .teacher-copy .circle {width:39px;height:39px}
- .closing-title {align-items:flex-start;flex-direction:column;padding-top:50px}
- .contact .area-map {aspect-ratio:1.4}
+ .closing-title {align-items:flex-start;flex-direction:column;padding-top:30px}
+ .contact .area-map {width:100%;aspect-ratio:1.65}
  .evening {padding-bottom:45px}
- .closing-word span {font-size:18vw}
+ .closing-word span {font-size:13vw}
  .contact footer small {order:0}
 }
 @media(max-width:350px){.masthead>.brand{width:104px}}

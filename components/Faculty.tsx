@@ -20,8 +20,15 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   const rotation={turn:0}
   let target=0, visible=false, hovered=false, focused=false, locked=false, dragging=false, speed=0, cooldown=0
   const media=matchMedia('(prefers-reduced-motion: reduce)')
-  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()})
-  const hover=()=>{hovered=root.matches(':hover')&&matchMedia('(hover:hover)').matches;sync()}
+  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(!visible)hovered=false;sync()})
+  // Entering the full-width section during a scroll is not an intentional hover.
+  const hover=(event:globalThis.PointerEvent)=>{
+    const inside=(selector:string)=>{
+      const rect=root.querySelector(selector)?.getBoundingClientRect()
+      return !!rect&&event.clientX>=rect.left&&event.clientX<=rect.right&&event.clientY>=rect.top&&event.clientY<=rect.bottom
+    }
+    hovered=visible&&event.pointerType==='mouse'&&(inside('.portraits')||inside('.teacher-copy'))
+  }
   const focus=(event:FocusEvent)=>{
     focused=event.type==='focusin'||(event.relatedTarget instanceof Node&&root.contains(event.relatedTarget))
     sync()
@@ -33,6 +40,7 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   function tick(_time:number,delta:number){
     const dt=Math.min(delta/1000,.06)
     const stop=hovered||focused||locked||dragging||!!tween?.isActive()||performance.now()<cooldown
+    if(stop){speed=0;return}
     speed+=(Number(!stop)-speed)*(1-Math.exp(-dt*5))
     if(speed<.001)return
     rotation.turn+=speed*dt/7
@@ -40,7 +48,7 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
     paint()
   }
   observer.observe(root)
-  root.addEventListener('pointerenter',hover);root.addEventListener('pointerleave',hover)
+  window.addEventListener('pointermove',hover)
   root.addEventListener('focusin',focus);root.addEventListener('focusout',focus)
   document.addEventListener('visibilitychange',sync);media.addEventListener('change',sync)
   let tween:gsap.core.Tween|undefined
@@ -90,7 +98,7 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
     drag(turn:number){rotation.turn=turn;paint()},
     release(velocity:number){settle(Math.round(rotation.turn+velocity))},
     dispose(){tween?.kill();gsap.ticker.remove(tick);observer.disconnect()
-      root.removeEventListener('pointerenter',hover);root.removeEventListener('pointerleave',hover)
+      window.removeEventListener('pointermove',hover)
       root.removeEventListener('focusin',focus);root.removeEventListener('focusout',focus)
       document.removeEventListener('visibilitychange',sync);media.removeEventListener('change',sync)}
   }
