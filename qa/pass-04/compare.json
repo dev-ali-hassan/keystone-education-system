@@ -1,0 +1,54 @@
+[
+  {
+    "reducedMotion": "reduce",
+    "faculty": {
+      "fps": 60,
+      "p95Ms": 17,
+      "longFrames": 0
+    },
+    "results": {
+      "fps": 52,
+      "p95Ms": 17,
+      "longFrames": 1
+    }
+  },
+  {
+    "reducedMotion": "no-preference",
+    "faculty": {
+      "fps": 54.4,
+      "p95Ms": 19,
+      "longFrames": 2
+    },
+    "results": {
+      "fps": 54.5,
+      "p95Ms": 33.4,
+      "longFrames": 2
+    }
+  },
+  {
+    "reducedMotion": "no-preference",
+    "faculty": {
+      "fps": 58.2,
+      "p95Ms": 17.3,
+      "longFrames": 2
+    },
+    "results": {
+      "fps": 58.8,
+      "p95Ms": 17.6,
+      "longFrames": 0
+    }
+  },
+  {
+    "reducedMotion": "reduce",
+    "faculty": {
+      "fps": 60,
+      "p95Ms": 17.1,
+      "longFrames": 0
+    },
+    "results": {
+      "fps": 60,
+      "p95Ms": 17,
+      "longFrames": 0
+    }
+  }
+]

@@ -1,0 +1,408 @@
+{
+  "url": "http://127.0.0.1:3100",
+  "timestamp": "2026-12-22T04:00:46.799Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "reducedMotion": "no-preference",
+      "scene": {
+        "medianMs": 16.7,
+        "p95Ms": 17.2,
+        "over34ms": 1,
+        "resolutions": [
+          "1440x900"
+        ],
+        "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 179,
+        "elapsedMs": 3016,
+        "rafFps": 59.4,
+        "buffer": [
+          1440,
+          900
+        ],
+        "css": [
+          1440,
+          900
+        ]
+      },
+      "initial": {
+        "requests": 20,
+        "transferredBytes": 1414600,
+        "encodedBytes": 1408600,
+        "scriptBytes": 306178,
+        "imageBytes": 990296
+      },
+      "pauseResume": true,
+      "reverse": true,
+      "scrollWidth": 1440,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "about": [
+          0,
+          1638,
+          1440,
+          972
+        ],
+        "academics": [
+          0,
+          2610,
+          1440,
+          935
+        ],
+        "faculty": [
+          0,
+          3545,
+          1440,
+          898
+        ],
+        "results": [
+          0,
+          4443,
+          1440,
+          964
+        ],
+        "academy-life": [
+          0,
+          5407,
+          1440,
+          1293
+        ],
+        "contact": [
+          0,
+          6700,
+          1440,
+          964
+        ]
+      },
+      "afterNavigation": {
+        "requests": 59,
+        "transferredBytes": 2706596,
+        "encodedBytes": 2688896,
+        "scriptBytes": 306178,
+        "imageBytes": 2270592
+      },
+      "completed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reducedMotion": "no-preference",
+      "scene": {
+        "medianMs": 16.7,
+        "p95Ms": 17,
+        "over34ms": 0,
+        "resolutions": [
+          "390x844"
+        ],
+        "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 181,
+        "elapsedMs": 3016,
+        "rafFps": 60,
+        "buffer": [
+          390,
+          844
+        ],
+        "css": [
+          390,
+          844
+        ]
+      },
+      "initial": {
+        "requests": 20,
+        "transferredBytes": 1347328,
+        "encodedBytes": 1341328,
+        "scriptBytes": 306178,
+        "imageBytes": 923024
+      },
+      "pauseResume": true,
+      "reverse": true,
+      "scrollWidth": 390,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "about": [
+          0,
+          1536,
+          390,
+          1090
+        ],
+        "academics": [
+          0,
+          2626,
+          390,
+          1054
+        ],
+        "faculty": [
+          0,
+          3680,
+          390,
+          847
+        ],
+        "results": [
+          0,
+          4527,
+          390,
+          768
+        ],
+        "academy-life": [
+          0,
+          5295,
+          390,
+          1377
+        ],
+        "contact": [
+          0,
+          6672,
+          390,
+          1102
+        ]
+      },
+      "mobileNavigation": true,
+      "completed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "reducedMotion": "reduce",
+      "fallback": [
+        1920,
+        1200
+      ],
+      "scrollWidth": 1920,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "about": [
+          0,
+          1080,
+          1920,
+          1229
+        ],
+        "academics": [
+          0,
+          2309,
+          1920,
+          1147
+        ],
+        "faculty": [
+          0,
+          3457,
+          1920,
+          1129
+        ],
+        "results": [
+          0,
+          4586,
+          1920,
+          1125
+        ],
+        "academy-life": [
+          0,
+          5711,
+          1920,
+          1646
+        ],
+        "contact": [
+          0,
+          7357,
+          1920,
+          1190
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "reducedMotion": "reduce",
+      "fallback": [
+        1920,
+        1200
+      ],
+      "scrollWidth": 1280,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          1280,
+          800
+        ],
+        "about": [
+          0,
+          800,
+          1280,
+          907
+        ],
+        "academics": [
+          0,
+          1707,
+          1280,
+          838
+        ],
+        "faculty": [
+          0,
+          2544,
+          1280,
+          813
+        ],
+        "results": [
+          0,
+          3357,
+          1280,
+          869
+        ],
+        "academy-life": [
+          0,
+          4226,
+          1280,
+          1152
+        ],
+        "contact": [
+          0,
+          5379,
+          1280,
+          877
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "reducedMotion": "reduce",
+      "fallback": [
+        1140,
+        1500
+      ],
+      "scrollWidth": 768,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "about": [
+          0,
+          1024,
+          768,
+          1187
+        ],
+        "academics": [
+          0,
+          2211,
+          768,
+          1262
+        ],
+        "faculty": [
+          0,
+          3473,
+          768,
+          830
+        ],
+        "results": [
+          0,
+          4303,
+          768,
+          786
+        ],
+        "academy-life": [
+          0,
+          5089,
+          768,
+          1461
+        ],
+        "contact": [
+          0,
+          6549,
+          768,
+          1258
+        ]
+      },
+      "completed": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "reducedMotion": "reduce",
+      "fallback": [
+        745,
+        1580
+      ],
+      "scrollWidth": 360,
+      "geometry": {
+        "home": [
+          0,
+          0,
+          360,
+          800
+        ],
+        "about": [
+          0,
+          800,
+          360,
+          1096
+        ],
+        "academics": [
+          0,
+          1896,
+          360,
+          1049
+        ],
+        "faculty": [
+          0,
+          2945,
+          360,
+          819
+        ],
+        "results": [
+          0,
+          3764,
+          360,
+          745
+        ],
+        "academy-life": [
+          0,
+          4509,
+          360,
+          1340
+        ],
+        "contact": [
+          0,
+          5848,
+          360,
+          1078
+        ]
+      },
+      "completed": true
+    }
+  ],
+  "accessibility": {
+    "desktop": {
+      "passedRules": 50,
+      "incompleteRules": 1,
+      "violations": []
+    },
+    "mobile": {
+      "passedRules": 50,
+      "incompleteRules": 1,
+      "violations": []
+    }
+  },
+  "errors": [],
+  "browser": "159.0.8154.110"
+}

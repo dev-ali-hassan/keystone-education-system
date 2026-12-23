@@ -1,0 +1,320 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 900
+      },
+      {
+        "id": "about",
+        "y": 1638,
+        "end": 2649
+      },
+      {
+        "id": "academics",
+        "y": 2649,
+        "end": 3699
+      },
+      {
+        "id": "faculty",
+        "y": 3699,
+        "end": 4692
+      },
+      {
+        "id": "results",
+        "y": 4692,
+        "end": 5794
+      },
+      {
+        "id": "academy-life",
+        "y": 5794,
+        "end": 7105
+      },
+      {
+        "id": "contact",
+        "y": 7105,
+        "end": 8064
+      }
+    ],
+    "scrollWidth": 1440,
+    "full": 8064,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/nib.svg\") 1 2, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3699,
+      3699,
+      3699,
+      3699,
+      3699
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 844
+      },
+      {
+        "id": "about",
+        "y": 1536,
+        "end": 2630
+      },
+      {
+        "id": "academics",
+        "y": 2630,
+        "end": 3915
+      },
+      {
+        "id": "faculty",
+        "y": 3915,
+        "end": 4830
+      },
+      {
+        "id": "results",
+        "y": 4830,
+        "end": 5711
+      },
+      {
+        "id": "academy-life",
+        "y": 5711,
+        "end": 7098
+      },
+      {
+        "id": "contact",
+        "y": 7098,
+        "end": 8180
+      }
+    ],
+    "scrollWidth": 390,
+    "full": 8180,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3915,
+      3915,
+      3915,
+      3915,
+      3915
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 1024
+      },
+      {
+        "id": "about",
+        "y": 1864,
+        "end": 3154
+      },
+      {
+        "id": "academics",
+        "y": 3154,
+        "end": 4594
+      },
+      {
+        "id": "faculty",
+        "y": 4594,
+        "end": 5578
+      },
+      {
+        "id": "results",
+        "y": 5578,
+        "end": 6432
+      },
+      {
+        "id": "academy-life",
+        "y": 6432,
+        "end": 7890
+      },
+      {
+        "id": "contact",
+        "y": 7890,
+        "end": 9115
+      }
+    ],
+    "scrollWidth": 768,
+    "full": 9115,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      4594,
+      4594,
+      4594,
+      4594,
+      4594
+    ],
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 800
+      },
+      {
+        "id": "about",
+        "y": 1456,
+        "end": 2362
+      },
+      {
+        "id": "academics",
+        "y": 2362,
+        "end": 3322
+      },
+      {
+        "id": "faculty",
+        "y": 3322,
+        "end": 4219
+      },
+      {
+        "id": "results",
+        "y": 4219,
+        "end": 5210
+      },
+      {
+        "id": "academy-life",
+        "y": 5210,
+        "end": 6379
+      },
+      {
+        "id": "contact",
+        "y": 6379,
+        "end": 7252
+      }
+    ],
+    "scrollWidth": 1280,
+    "full": 7252,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/nib.svg\") 1 2, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3322,
+      3322,
+      3322,
+      3322,
+      3322
+    ],
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 1080
+      },
+      {
+        "id": "about",
+        "y": 1966,
+        "end": 3215
+      },
+      {
+        "id": "academics",
+        "y": 3215,
+        "end": 4496
+      },
+      {
+        "id": "faculty",
+        "y": 4496,
+        "end": 5710
+      },
+      {
+        "id": "results",
+        "y": 5710,
+        "end": 6996
+      },
+      {
+        "id": "academy-life",
+        "y": 6996,
+        "end": 8636
+      },
+      {
+        "id": "contact",
+        "y": 8636,
+        "end": 9796
+      }
+    ],
+    "scrollWidth": 1920,
+    "full": 9796,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/nib.svg\") 1 2, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      4496,
+      4496,
+      4496,
+      4496,
+      4496
+    ],
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 800
+      },
+      {
+        "id": "about",
+        "y": 1456,
+        "end": 2544
+      },
+      {
+        "id": "academics",
+        "y": 2544,
+        "end": 3812
+      },
+      {
+        "id": "faculty",
+        "y": 3812,
+        "end": 4695
+      },
+      {
+        "id": "results",
+        "y": 4695,
+        "end": 5546
+      },
+      {
+        "id": "academy-life",
+        "y": 5546,
+        "end": 6892
+      },
+      {
+        "id": "contact",
+        "y": 6892,
+        "end": 7946
+      }
+    ],
+    "scrollWidth": 360,
+    "full": 7946,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3812,
+      3812,
+      3812,
+      3812,
+      3812
+    ],
+    "errors": []
+  }
+]

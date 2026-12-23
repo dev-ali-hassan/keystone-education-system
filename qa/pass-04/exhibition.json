@@ -1,0 +1,56 @@
+[
+  {
+    "width": 1440,
+    "faculty": {
+      "fps": 52.4,
+      "p95Ms": 17.6,
+      "marksSeen": 0,
+      "shiftPx": 0
+    },
+    "results": {
+      "fps": 46.7,
+      "p95Ms": 50,
+      "marksSeen": 42,
+      "shiftPx": 0
+    },
+    "diff": 0,
+    "cls": 0.00005847465190704303,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "faculty": {
+      "fps": 57.5,
+      "p95Ms": 17.2,
+      "marksSeen": 0,
+      "shiftPx": 0
+    },
+    "results": {
+      "fps": 58.8,
+      "p95Ms": 17.5,
+      "marksSeen": 50,
+      "shiftPx": 0
+    },
+    "diff": 0,
+    "cls": 0,
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "faculty": {
+      "fps": 56.9,
+      "p95Ms": 16.9,
+      "marksSeen": 0,
+      "shiftPx": 0
+    },
+    "results": {
+      "fps": 58.8,
+      "p95Ms": 17,
+      "marksSeen": 1,
+      "shiftPx": 0
+    },
+    "diff": 0,
+    "cls": 0.00023863720893859864,
+    "errors": []
+  }
+]

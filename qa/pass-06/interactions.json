@@ -1,0 +1,64 @@
+{
+  "errors": [],
+  "layouts": [
+    {
+      "w": 320,
+      "gap": 12.234375,
+      "userSelect": true
+    },
+    {
+      "w": 360,
+      "gap": 16.03125,
+      "userSelect": true
+    },
+    {
+      "w": 390,
+      "gap": 30.453125,
+      "userSelect": true
+    },
+    {
+      "w": 768,
+      "gap": 286.15625,
+      "userSelect": true
+    },
+    {
+      "w": 961,
+      "gap": 577.3125,
+      "userSelect": true
+    },
+    {
+      "w": 1024,
+      "gap": 577.3125,
+      "userSelect": true
+    },
+    {
+      "w": 1280,
+      "gap": 628.234375,
+      "userSelect": true
+    },
+    {
+      "w": 1440,
+      "gap": 719.078125,
+      "userSelect": true
+    }
+  ],
+  "teachers": [
+    "Faisal Mahmood",
+    "Hina Farooq",
+    "Sana Aftab",
+    "Tariq Iqbal",
+    "Nadia Rauf"
+  ],
+  "albums": [
+    "Among the pines\nGenerated illustration\n1 / 2",
+    "Evening light\nGenerated illustration\n1 / 2",
+    "In the classroom\nGenerated illustration\n1 / 3",
+    "An afternoon of cricket\nGenerated illustration\n1 / 2",
+    "Recognition day\nGenerated illustration\n1 / 2"
+  ],
+  "nav": [
+    1440,
+    1316.96875,
+    1094.40625
+  ]
+}

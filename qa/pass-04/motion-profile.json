@@ -1,0 +1,148 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "scale": 1,
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": [
+      {
+        "name": "opening",
+        "rafFps": 58.5,
+        "medianMs": 16.7,
+        "p95Ms": 16.9,
+        "longestMs": 66.6,
+        "over34ms": 2,
+        "buffers": [
+          "1440x900"
+        ],
+        "maxDraws": 18,
+        "maxTriangles": 31134
+      },
+      {
+        "name": "paper and about",
+        "rafFps": 59,
+        "medianMs": 16.7,
+        "p95Ms": 17,
+        "longestMs": 83.4,
+        "over34ms": 1,
+        "buffers": [
+          "1440x900"
+        ],
+        "maxDraws": 12,
+        "maxTriangles": 26574
+      },
+      {
+        "name": "academics approach",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 17.2,
+        "longestMs": 17.3,
+        "over34ms": 0,
+        "buffers": [
+          "1440x900"
+        ],
+        "maxDraws": 5,
+        "maxTriangles": 44816
+      },
+      {
+        "name": "class changes",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 17,
+        "longestMs": 17.6,
+        "over34ms": 0,
+        "buffers": [
+          "1440x900"
+        ],
+        "maxDraws": 11,
+        "maxTriangles": 67380
+      },
+      {
+        "name": "fast reverse",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 17.1,
+        "longestMs": 17.8,
+        "over34ms": 0,
+        "buffers": [
+          "1440x900"
+        ],
+        "maxDraws": 18,
+        "maxTriangles": 31134
+      }
+    ]
+  },
+  {
+    "width": 392,
+    "height": 844,
+    "scale": 2,
+    "renderer": "ANGLE (Intel, Intel(R) HD Graphics 620 (0x00005916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": [
+      {
+        "name": "opening",
+        "rafFps": 59.8,
+        "medianMs": 16.7,
+        "p95Ms": 17,
+        "longestMs": 33.2,
+        "over34ms": 0,
+        "buffers": [
+          "784x1688"
+        ],
+        "maxDraws": 18,
+        "maxTriangles": 25214
+      },
+      {
+        "name": "paper and about",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 17,
+        "longestMs": 17.5,
+        "over34ms": 0,
+        "buffers": [
+          "784x1688"
+        ],
+        "maxDraws": 12,
+        "maxTriangles": 20654
+      },
+      {
+        "name": "academics approach",
+        "rafFps": 59.5,
+        "medianMs": 16.7,
+        "p95Ms": 17.2,
+        "longestMs": 31.3,
+        "over34ms": 0,
+        "buffers": [
+          "784x1688"
+        ],
+        "maxDraws": 5,
+        "maxTriangles": 25312
+      },
+      {
+        "name": "class changes",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 16.9,
+        "longestMs": 17.6,
+        "over34ms": 0,
+        "buffers": [
+          "784x1688"
+        ],
+        "maxDraws": 11,
+        "maxTriangles": 35108
+      },
+      {
+        "name": "fast reverse",
+        "rafFps": 60,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "longestMs": 17.2,
+        "over34ms": 0,
+        "buffers": [
+          "784x1688"
+        ],
+        "maxDraws": 18,
+        "maxTriangles": 25214
+      }
+    ]
+  }
+]

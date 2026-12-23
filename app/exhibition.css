@@ -1,0 +1,124 @@
+* { -webkit-user-select:none; user-select:none }
+img,svg,a { -webkit-user-drag:none }
+:is(input,textarea,[contenteditable]:not([contenteditable=false])), [contenteditable]:not([contenteditable=false]) * { -webkit-user-select:text; user-select:text; cursor:text }
+
+/* Give the object and course the same vertical centre. */
+.academic { padding-block:calc(var(--section)*.8 + 1.8vw) calc(var(--section)*.65) }
+.academic-top .body-copy { margin-block:16px 22px }
+.course li { padding-block:.68em }
+.course h4 { margin-top:22px }
+.academic .program-stack { margin-top:clamp(26px,2.1vw,42px) }
+.instrument figcaption { top:calc(100% + 25px) }
+@media(min-width:801px){
+  .academic .inner { grid-template-columns:45% 48% }
+  .academic .instrument { width:99%; margin:0 auto 40px }
+}
+@media(max-width:800px){
+  .academic { padding-top:calc(var(--section) + min(15vw,82px)); padding-bottom:58px }
+  .academic .program-stack { margin-top:77px }
+  .academic .instrument { margin-top:40px; width:min(67vw,340px) }
+  .academic-top .body-copy { margin-block:14px 21px }
+}
+
+/* Keep the board in ordinary document flow until ScrollTrigger mounts.
+   A short viewport can scroll the whole board before it sticks. */
+.results.band { padding:0; overflow:visible; background:#040d1f }
+.results::before,.results::after { content:none }
+.achievement-stage {
+  position:relative; isolation:isolate; min-height:100svh; overflow:clip;
+  padding:calc(var(--bar) + clamp(20px,3.2svh,54px)) var(--edge) clamp(22px,4svh,60px);
+  display:grid; align-content:center; background:linear-gradient(125deg,#040e22,#0d2346 56%,#051126);
+}
+.achievement-stage .inner { width:100%; min-width:0 }
+.achievement-stage::before,.achievement-stage::after {
+  content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  opacity:var(--light,1);
+}
+.achievement-stage::before {
+  background:radial-gradient(ellipse at 50% 63%,#234779 0%,#14366abc 22%,transparent 60%),
+    linear-gradient(119deg,transparent 18%,#739dd00e 35%,transparent 35.1% 55%,#558dda0c 55.1%,transparent 71%);
+}
+.achievement-stage::after { background:url(/brand/crest.svg) center 69% / auto 89% no-repeat; opacity:calc(.045 * var(--light,1)) }
+.results[data-directed] .achievement-stage { position:sticky; top:0 }
+.results[data-directed]::after { content:''; display:block; height:154svh; position:static }
+.results .result-top { padding-bottom:clamp(16px,2.55svh,40px); clip-path:inset(-6% -3% calc(112% - var(--light,1)*117%) -3%) }
+.results .result-top h2 { font-size:clamp(44px,min(5vw,7.3svh),84px) }
+.results .result-top .eyebrow { margin-bottom:9px }
+.results .podium { margin:clamp(46px,6.7svh,96px) auto clamp(20px,3.2svh,46px); width:100%; justify-content:center; gap:4.3% }
+.results .rank { animation:none; width:25%; position:relative }
+.results .rank-1 { width:32% }
+.results .rank-photo { width:min(77%,25svh,286px); margin-bottom:clamp(16px,2.4svh,32px) }
+.results .rank-1 .rank-photo { width:min(87%,32.2svh,373px); max-width:none }
+.results .rank-photo>span { font-size:clamp(42px,min(5vw,8svh),98px) }
+.results .score h3 { font-size:clamp(25px,min(2.3vw,3.8svh),44px) }
+.results .rank-1 .score h3 { font-size:clamp(31px,min(3vw,4.75svh),56px) }
+.results .score p { margin:7px 0 2px; font-size:clamp(16px,min(1.35vw,2.3svh),25px) }
+.results .rank strong { font-size:clamp(27px,min(2.4vw,4svh),48px) }
+.results .result-note { padding-top:14px }
+.rank-1 .arch::after {
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(155deg,#ffe1a44a,transparent 31%,transparent 82%,#bf90302b);
+  opacity:var(--score,1)
+}
+@media(prefers-reduced-motion:no-preference) {
+  .results[data-directed] .rank {
+    --rise:0; --score:0;
+    clip-path:inset(calc(102% - 144% * var(--rise)) -38% -14% -38%);
+    visibility:visible;
+  }
+  .results[data-directed] .rank-photo {
+    transform:translate3d(0,calc(99% * (1 - var(--rise))),0);
+    clip-path:inset(-38% -52% calc(99% * (1 - var(--rise))) -52%);
+    opacity:clamp(0,calc(var(--rise)*4),1);
+  }
+  .results[data-directed] .rank :is(.score,strong,.rank-photo>span) {
+    opacity:var(--score); translate:0 calc(16px * (1 - var(--score)));
+    clip-path:inset(calc(105% - 116% * var(--score)) -10% -14% -10%);
+  }
+  .results .podium[data-leaving=true] { animation:clear-rank .22s ease-in forwards }
+}
+@media(max-width:800px){
+  .results .result-top { flex-direction:row; align-items:end; gap:16px }
+  .results .result-top h2 { font-size:clamp(31px,5vw,42px) }
+  .results .rank-photo>span { font-size:5.8vw }
+  .results .rank { width:28% }
+  .results .rank-1 { width:35% }
+  .results .rank-photo { width:75% }
+}
+@media(max-width:650px){
+  .achievement-stage { padding-top:calc(var(--bar) + 16px); padding-bottom:18px }
+  .results .result-top { flex-direction:column; align-items:stretch; gap:14px; padding-bottom:12px }
+  .results .result-top .eyebrow { margin-bottom:4px; font-size:10px }
+  .results .result-top h2 { font-size:clamp(32px,9.2vw,47px) }
+  .results .filters label { gap:0; font-size:10px }
+  .results .filters select { padding-block:0; min-height:40px }
+  .results .filters svg { bottom:11px }
+  .results .podium { display:grid; grid-template-columns:1fr 1fr; gap:clamp(22px,3svh,34px) 5vw; margin:28px 0 16px }
+  .results .rank { display:block; width:100%; text-align:center }
+  .results .rank-1 { grid-column:1/3; padding:0; border:0 }
+  .results .rank .rank-photo { width:min(26vw,12.9svh); margin:0 auto 10px }
+  .results .rank-1.rank .rank-photo { width:min(41vw,18svh); margin:0 auto 10px }
+  .results .rank .rank-photo>span { font-size:clamp(30px,8vw,45px); top:0; transform:translate(-81%,-9%) }
+  .results .rank-1 .rank-photo>span { font-size:clamp(39px,11vw,56px) }
+  .results .rank .score { padding:0; display:contents }
+  .results[data-directed] .rank .score :is(p,h3) { opacity:var(--score); translate:0 calc(10px * (1 - var(--score))) }
+  .results .rank .score h3 { font-size:clamp(20px,5.5vw,28px); margin-bottom:3px }
+  .results .rank-1 .score h3 { font-size:clamp(25px,7.3vw,38px) }
+  .results .rank .score p { display:inline-block; font-size:clamp(12px,3.28vw,16px); margin:0 }
+  .results .rank strong { font-size:clamp(18px,4.95vw,25px); margin-left:6px; vertical-align:middle }
+  .results .result-note { text-align:center; padding-top:10px; font-size:11px }
+  .achievement-stage::after { background-size:125vw; background-position:center 44% }
+}
+@media(max-height:660px) and (min-width:651px){
+  .achievement-stage { padding-block:calc(var(--bar) + 16px) 14px }
+  .results .result-top { padding-bottom:10px }
+  .results .podium { margin:32px auto 16px }
+}
+@media(max-height:775px) and (max-width:650px){
+  .achievement-stage { padding-top:calc(var(--bar) + 10px); padding-bottom:10px }
+  .results .podium { margin:22px 0 11px; gap:19px 4vw }
+  .results .result-top { gap:8px; padding-bottom:7px }
+  .results .rank .rank-photo { width:min(26vw,11.8svh) }
+  .results .rank-1.rank .rank-photo { width:min(39vw,16svh) }
+  .results .result-note { padding-top:6px }
+}

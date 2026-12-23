@@ -1,0 +1,60 @@
+/* Keep all five course descriptions in the same grid cell for stable sizing. */
+.story h2+.body-copy { margin-top:clamp(24px,2.2vw,40px) }
+.academic-top .body-copy { margin-block:22px clamp(26px,2.3vw,42px) }
+.class-tabs { position:relative; isolation:isolate }
+.class-tabs .chosen { position:absolute; bottom:0; left:0; height:2px; width:20%; transition:transform .46s cubic-bezier(.34,.05,.13,1) }
+.class-tabs .chosen::before { content:''; display:block; margin:auto; width:1.25em; font-size:clamp(20px,1.75vw,32px); height:100%; background:var(--navy) }
+.program-stack .program-copy { animation:none }
+@media(min-width:801px) {
+  .program-stack { margin-top:clamp(38px,3.2vw,62px) }
+}
+.course li { padding-block:.81em }
+.podium .rank { animation:none; --delay:.1s }
+.podium .rank-3 { --delay:.2s }
+.podium .rank-1 { --delay:.38s }
+.arch { position:absolute; inset:0; overflow:hidden; border-radius:100vw 100vw 0 0 }
+.arch img { border-radius:0 }
+.rank-photo::before { transition:box-shadow .5s,border-color .5s }
+.rank-1 .rank-photo::before { box-shadow:0 -12px 35px -12px #eeb55b57 }
+.score p { margin-block:14px 9px; font-variant-numeric:tabular-nums }
+.score [data-marks] { display:inline-block; min-width:4ch; text-align:right }
+.rank strong { display:inline-block; transition:color .32s }
+.result-note span { display:block }
+@media(max-width:650px) {
+  .score p { margin:6px 0 0 }
+}
+@media(hover:hover) and (pointer:fine) {
+  .rank-photo:hover::before { box-shadow:0 -12px 36px -12px #f5c9745e; border-color:var(--gold) }
+  .rank:has(.rank-photo:hover) strong { color:#ffebc1 }
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .rank-photo:hover img {
+    transform:translate(var(--pan-x,0),var(--pan-y,0)) scale(1.058);
+  }
+}
+@keyframes line-mask {
+  from { clip-path:inset(0 100% 0 -3%); translate:-5px 0 }
+  to { clip-path:inset(-12% -4% -14% -3%); translate:0 }
+}
+@keyframes rise-mask {
+  from { clip-path:inset(105% -8% -12% -8%); translate:0 .26em }
+  to { clip-path:inset(-12% -8% -12% -8%); translate:0 }
+}
+@keyframes scan-print { from { clip-path:inset(100% 0 0 0) } to { clip-path:inset(0) } }
+@keyframes print-mask { from { clip-path:inset(0 0 101% 0) } to { clip-path:inset(0) } }
+@keyframes float-print { from { translate:0 -4%; scale:1.1 } to { translate:0; scale:1 } }
+@keyframes open-profile { from { clip-path:inset(0 100% 0 0) } to { clip-path:inset(0) } }
+@keyframes clear-rank { from { clip-path:inset(-40%) } to { clip-path:inset(-40% -40% -40% 103%) } }
+@media(prefers-reduced-motion:no-preference) {
+  .program-copy[aria-hidden=false] > :not(ul),.program-copy[aria-hidden=false] li {
+    animation:line-mask .53s var(--ease-out) .08s backwards;
+  }
+  .program-copy[aria-hidden=false] h3 { animation:rise-mask .56s var(--ease-out) .11s backwards }
+  .program-copy[aria-hidden=false] .body-copy { animation-delay:.17s }
+  .program-copy[aria-hidden=false] h4 { animation-delay:.21s }
+  .program-copy[aria-hidden=false] li { animation-delay:.25s }
+  .program-copy[aria-hidden=false] li:nth-child(n+3) { animation-delay:.30s }
+  .program-copy[aria-hidden=false] li:nth-child(n+5) { animation-delay:.35s }
+  .program-copy[aria-hidden=false] .fine { animation-delay:.39s }
+
+}

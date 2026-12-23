@@ -1,0 +1,320 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 900
+      },
+      {
+        "id": "about",
+        "y": 1638,
+        "end": 2644
+      },
+      {
+        "id": "academics",
+        "y": 2644,
+        "end": 3670
+      },
+      {
+        "id": "faculty",
+        "y": 3670,
+        "end": 4662
+      },
+      {
+        "id": "results",
+        "y": 4662,
+        "end": 5761
+      },
+      {
+        "id": "academy-life",
+        "y": 5761,
+        "end": 7072
+      },
+      {
+        "id": "contact",
+        "y": 7072,
+        "end": 8031
+      }
+    ],
+    "scrollWidth": 1440,
+    "full": 8031,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/pen.png\") 2 40, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3670,
+      3670,
+      3670,
+      3670,
+      3670
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 844
+      },
+      {
+        "id": "about",
+        "y": 1536,
+        "end": 2626
+      },
+      {
+        "id": "academics",
+        "y": 2626,
+        "end": 3893
+      },
+      {
+        "id": "faculty",
+        "y": 3893,
+        "end": 4807
+      },
+      {
+        "id": "results",
+        "y": 4807,
+        "end": 5688
+      },
+      {
+        "id": "academy-life",
+        "y": 5688,
+        "end": 7075
+      },
+      {
+        "id": "contact",
+        "y": 7075,
+        "end": 8157
+      }
+    ],
+    "scrollWidth": 390,
+    "full": 8157,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3893,
+      3893,
+      3893,
+      3893,
+      3893
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 1024
+      },
+      {
+        "id": "about",
+        "y": 1864,
+        "end": 3150
+      },
+      {
+        "id": "academics",
+        "y": 3150,
+        "end": 4570
+      },
+      {
+        "id": "faculty",
+        "y": 4570,
+        "end": 5554
+      },
+      {
+        "id": "results",
+        "y": 5554,
+        "end": 6405
+      },
+      {
+        "id": "academy-life",
+        "y": 6405,
+        "end": 7862
+      },
+      {
+        "id": "contact",
+        "y": 7862,
+        "end": 9087
+      }
+    ],
+    "scrollWidth": 768,
+    "full": 9087,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      4570,
+      4570,
+      4570,
+      4570,
+      4570
+    ],
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 800
+      },
+      {
+        "id": "about",
+        "y": 1456,
+        "end": 2358
+      },
+      {
+        "id": "academics",
+        "y": 2358,
+        "end": 3296
+      },
+      {
+        "id": "faculty",
+        "y": 3296,
+        "end": 4191
+      },
+      {
+        "id": "results",
+        "y": 4191,
+        "end": 5180
+      },
+      {
+        "id": "academy-life",
+        "y": 5180,
+        "end": 6348
+      },
+      {
+        "id": "contact",
+        "y": 6348,
+        "end": 7221
+      }
+    ],
+    "scrollWidth": 1280,
+    "full": 7221,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/pen.png\") 2 40, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3296,
+      3296,
+      3296,
+      3296,
+      3296
+    ],
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 1080
+      },
+      {
+        "id": "about",
+        "y": 1966,
+        "end": 3209
+      },
+      {
+        "id": "academics",
+        "y": 3209,
+        "end": 4459
+      },
+      {
+        "id": "faculty",
+        "y": 4459,
+        "end": 5673
+      },
+      {
+        "id": "results",
+        "y": 5673,
+        "end": 6955
+      },
+      {
+        "id": "academy-life",
+        "y": 6955,
+        "end": 8595
+      },
+      {
+        "id": "contact",
+        "y": 8595,
+        "end": 9755
+      }
+    ],
+    "scrollWidth": 1920,
+    "full": 9755,
+    "cursor": "url(\"http://127.0.0.1:3100/brand/pen.png\") 2 40, auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      4459,
+      4459,
+      4459,
+      4459,
+      4459
+    ],
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "sections": [
+      {
+        "id": "home",
+        "y": 0,
+        "end": 800
+      },
+      {
+        "id": "about",
+        "y": 1456,
+        "end": 2540
+      },
+      {
+        "id": "academics",
+        "y": 2540,
+        "end": 3790
+      },
+      {
+        "id": "faculty",
+        "y": 3790,
+        "end": 4672
+      },
+      {
+        "id": "results",
+        "y": 4672,
+        "end": 5523
+      },
+      {
+        "id": "academy-life",
+        "y": 5523,
+        "end": 6869
+      },
+      {
+        "id": "contact",
+        "y": 6869,
+        "end": 7923
+      }
+    ],
+    "scrollWidth": 360,
+    "full": 7923,
+    "cursor": "auto",
+    "headline": "Only seekers find knowledge.",
+    "facultyTopByClass": [
+      3790,
+      3790,
+      3790,
+      3790,
+      3790
+    ],
+    "errors": []
+  }
+]
