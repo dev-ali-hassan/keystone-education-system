@@ -3,7 +3,7 @@
 import {useLayoutEffect,useRef,useState} from 'react'
 import type {PointerEvent} from 'react'
 import Image from 'next/image'
-import {ArrowLeft,ArrowRight,Pause,Play} from 'lucide-react'
+import {ArrowLeft,ArrowRight} from 'lucide-react'
 import {gsap} from 'gsap'
 import {reduced} from './exhibition'
 import type {Teacher} from '@/content/people'
@@ -18,7 +18,7 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   const bios=Array.from(root.querySelectorAll<HTMLElement>('.teacher-bio'))
   const count=cards.length
   const rotation={turn:0}
-  let target=0, visible=false, hovered=false, focused=false, locked=false, dragging=false, speed=0, cooldown=0
+  let target=0, visible=false, hovered=false, focused=false, dragging=false, speed=0, cooldown=0
   const media=matchMedia('(prefers-reduced-motion: reduce)')
   const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(!visible)hovered=false;sync()})
   // Entering the full-width section during a scroll is not an intentional hover.
@@ -39,7 +39,7 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   }
   function tick(_time:number,delta:number){
     const dt=Math.min(delta/1000,.06)
-    const stop=hovered||focused||locked||dragging||!!tween?.isActive()||performance.now()<cooldown
+    const stop=hovered||focused||dragging||!!tween?.isActive()||performance.now()<cooldown
     if(stop){speed=0;return}
     speed+=(Number(!stop)-speed)*(1-Math.exp(-dt*5))
     if(speed<.001)return
@@ -93,7 +93,6 @@ function wheel(root:HTMLElement,select:(i:number)=>void){
   return {
     move:(by:number)=>settle(target+by),
     pick:(i:number)=>settle(Math.round(rotation.turn-offset(i))),
-    pause(value:boolean){locked=value;sync()},
     begin(){tween?.kill();dragging=true;speed=0;return rotation.turn},
     drag(turn:number){rotation.turn=turn;paint()},
     release(velocity:number){settle(Math.round(rotation.turn+velocity))},
@@ -110,7 +109,6 @@ export default function Faculty({people,note}:{people:Teacher[],note:string}){
   const gesture=useRef<{x:number,y:number,start:number,time:number,last:number,axis?:string,speed:number,id:number}|null>(null)
   const ignoreClick=useRef(false)
   const [active,setActive]=useState(0)
-  const [paused,setPaused]=useState(false)
   useLayoutEffect(()=>{
     const root=section.current!
     const controller=control.current=wheel(root,setActive)
@@ -169,8 +167,6 @@ export default function Faculty({people,note}:{people:Teacher[],note:string}){
         <div className="pager">
           <button className="circle" aria-label="Previous teacher" onClick={()=>control.current?.move(-1)}><ArrowLeft/></button>
           <button className="circle" aria-label="Next teacher" onClick={()=>control.current?.move(1)}><ArrowRight/></button>
-          <button className="circle" aria-label={paused?'Play automatic rotation':'Pause automatic rotation'} aria-pressed={paused}
-            onClick={()=>{control.current?.pause(!paused);setPaused(!paused)}}>{paused?<Play/>:<Pause/>}</button>
           <span role="status" className="sr-only">{people[active].name}, {active+1} of {people.length}</span>
         </div>
         <p className="fine">{note} {people[active].status==='demo'&&'Fictional profiles and generated portraits for demonstration.'}</p>
