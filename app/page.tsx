@@ -13,6 +13,7 @@ import './motion.css'
 import './exhibition.css'
 import './stories.css'
 import './refinement.css'
+import './ending.css'
 
 export default function Home() {
   const {identity, about, programs, subjects, teaching, faculty, results, gallery, hours, location, mode} = getSite()
